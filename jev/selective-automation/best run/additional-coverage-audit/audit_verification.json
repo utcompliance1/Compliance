@@ -1,0 +1,43 @@
+{
+  "scope": "26 new acceptances beyond DistilBERT >=0.90",
+  "new_api_calls": 0,
+  "cohort_ids": [
+    71217,
+    71402,
+    71628,
+    71637,
+    71646,
+    71733,
+    71776,
+    71897,
+    72137,
+    72213,
+    72215,
+    72232,
+    72469,
+    72490,
+    72806,
+    72849,
+    72864,
+    72977,
+    73017,
+    73098,
+    73459,
+    73483,
+    73674,
+    73792,
+    73820,
+    73870
+  ],
+  "accepted": 26,
+  "correct": 18,
+  "errors": 8,
+  "saved_reason_available": 0,
+  "verbatim_quote_substring_checks": 62,
+  "sources": {
+    "distilbert/selective-automation/pass13/evaluation_decisions.csv": "f4310fd6051225b964a28767e92033b0b8d5f016fc82cca4f74f8d593c6fe1df",
+    "distilbert/selective-automation/pass13/jev_evaluation_predictions.jsonl": "bd2aae5b58982c78967ab5b1d7e133167f6992e0a709f190a5a4a835bcbe1a7a",
+    "distilbert/selective-automation/pass13/jev_prompt.json": "f70847f59ab288c12e547b114435cb46f59e39d2f82adacfc044c55b864dbfb6",
+    "jev/full-test-focused/jev_sample.json": "280ac8047a1150d5b09dd385433a569dd30b6f911a70a1436df8535e5faada56"
+  }
+}

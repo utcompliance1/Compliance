@@ -67,3 +67,8 @@ From the repository root:
 ```
 
 The audit independently reconstructs all 1,200 routing decisions and checks source hashes, dataset joins, split separation, and calibration-only rule selection.
+
+
+## Additional-coverage audit
+
+The [26-case audit](additional-coverage-audit/README.md) examines JEV's extra acceptances beyond DistilBERT's 0.90 cutoff. Those cases were **18/26 correct (69.2%)**; DistilBERT alone accepted 515/1,200 at 94.17% accuracy. The report includes our reconstructed explanations, exact case excerpts, all eight errors, and proposed xverifier tests. Overall hybrid accuracy should not be confused with accuracy on the newly added subset.
